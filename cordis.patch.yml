@@ -1,0 +1,4 @@
+# dsh-provider-model-switch 的 Loader 行：Host 半侧只有一条同源 JSON 路由（无客户端 bundle）。
+- insert:
+    - id: model-switch
+      name: dsh-provider-model-switch

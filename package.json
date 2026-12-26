@@ -1,0 +1,52 @@
+{
+  "name": "dsh-provider-model-switch",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 供应商级模型开关：在「设置 → 模型」里一键隐藏或恢复整个供应商的模型，不删除配置与 API Key。",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "author": "ELMJ <djp175@126.com>",
+  "keywords": [
+    "dsh",
+    "dsh-plugins",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "model-switch",
+    "provider",
+    "model-picker"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erlingmijiang/dsh-provider-model-switch.git"
+  },
+  "homepage": "https://github.com/erlingmijiang/dsh-provider-model-switch#readme",
+  "bugs": {
+    "url": "https://github.com/erlingmijiang/dsh-provider-model-switch/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "1-应用补丁.bat",
+    "2-一键恢复.bat",
+    "patch/patch-asar.cjs",
+    "patch/backup-asar.cjs",
+    "patch/verify-asar.cjs",
+    "patch/verify-patch.cjs"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
